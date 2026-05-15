@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "remera_main",
+        "muhanda": "Giporoso - Sonatubes (Umuhanda Mukuru)",
+        "status": "Heavy Traffic (Umutuku)",
+        "color": "red",
+        "speed": "12 km/h",
+        "type": "main"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[30.1035, -1.9592], [30.0950, -1.9605], [30.0885, -1.9615]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "remera_alt",
+        "muhanda": "Kabeza - Niboye (Inzira y'Ubusamo/Alternative)",
+        "status": "Clear (Icyatsi)",
+        "color": "blue",
+        "speed": "45 km/h",
+        "type": "alternative"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[30.1035, -1.9592], [30.0980, -1.9680], [30.0800, -1.9650], [30.0680, -1.9610]]
+      }
+    }
+  ]
+}

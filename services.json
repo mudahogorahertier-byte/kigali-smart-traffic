@@ -1,0 +1,5 @@
+[
+  {"name": "King Faisal Hospital", "lat": -1.9430, "lon": 30.0910, "icon": "plus", "color": "red"},
+  {"name": "Sofia Speed Camera", "lat": -1.9550, "lon": 30.0910, "icon": "camera", "color": "black"},
+  {"name": "Remera Mechanical Garage", "lat": -1.9575, "lon": 30.1010, "icon": "wrench", "color": "blue"}
+]
